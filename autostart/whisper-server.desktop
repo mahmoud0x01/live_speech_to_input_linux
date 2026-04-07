@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Whisper Dictation Server
+Comment=GPU-accelerated offline speech recognition server
+Exec=bash -c 'source /home/%u/dictation/venv/bin/activate && python3 /home/%u/dictation/whisper_server.py'
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=5

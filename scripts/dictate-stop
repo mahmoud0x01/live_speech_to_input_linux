@@ -1,0 +1,14 @@
+#!/bin/bash
+# Signal the streaming loop to stop
+rm -f /tmp/dictation-running
+
+# Kill the python client
+if [ -f /tmp/dictation-stream.pid ]; then
+    while read -r pid; do
+        kill "$pid" 2>/dev/null
+    done < /tmp/dictation-stream.pid
+    rm -f /tmp/dictation-stream.pid
+fi
+
+pkill arecord 2>/dev/null
+notify-send "Dictation" "⏹ Stopped"

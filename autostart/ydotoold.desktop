@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ydotoold
+Comment=ydotool input daemon for Wayland keyboard simulation
+Exec=ydotoold
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=2
